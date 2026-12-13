@@ -1,4 +1,4 @@
-# Helloo there, I'm Sowmiya 👋
+# Helloo, I'm Sowmiya 
 
 ### Computer Science Engineering Student | Builder | Problem Solver
 
